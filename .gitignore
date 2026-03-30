@@ -1,0 +1,14 @@
+.env
+token.json
+outlook_token.json
+credentials.json
+
+# Attachments folder - contains real email files
+attachments/
+
+# Output folder - contains real email data
+output/
+
+# Python cache
+__pycache__/
+*.pyc
