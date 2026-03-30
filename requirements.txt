@@ -1,0 +1,13 @@
+beautifulsoup4
+lxml
+pymupdf
+python-docx
+openpyxl
+pandas
+groq
+google-auth
+google-auth-oauthlib
+google-api-python-client
+msal
+requests
+python-dotenv
