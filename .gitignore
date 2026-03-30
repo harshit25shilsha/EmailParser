@@ -1,0 +1,7 @@
+env
+.env
+credentials.json
+outlook_token.json
+myvenv
+__pycache__/
+
