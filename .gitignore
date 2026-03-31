@@ -5,3 +5,10 @@ outlook_token.json
 myvenv
 __pycache__/
 
+attachments/
+token.json
+
+test_gmail_parser.py
+test_outlook_parser.py
+gmail_last_run.json
+__init__.py
